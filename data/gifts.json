@@ -1,0 +1,162 @@
+[
+    {
+      "name": "Ridiculous Coffee Mug",
+      "description": "An oversized mug with a sarcastic or absurd saying.",
+      "category": "Humor",
+      "steal_count": 0,
+      "currently_owned_by": null,
+      "is_dead": false
+    },
+    {
+      "name": "Mini Desk Vacuum",
+      "description": "A tiny vacuum for cleaning crumbs and dust from keyboards.",
+      "category": "Gadgets",
+      "steal_count": 0,
+      "currently_owned_by": null,
+      "is_dead": false
+    },
+    {
+      "name": "Ugly Holiday Sweater Socks",
+      "description": "Loud, mismatched socks with over-the-top holiday designs.",
+      "category": "Apparel",
+      "steal_count": 0,
+      "currently_owned_by": null,
+      "is_dead": false
+    },
+    {
+      "name": "Hot Sauce Sampler",
+      "description": "A set of small bottles ranging from mild to extremely spicy.",
+      "category": "Food",
+      "steal_count": 0,
+      "currently_owned_by": null,
+      "is_dead": false
+    },
+    {
+      "name": "Toilet Golf Game",
+      "description": "A novelty putting green designed to use in the bathroom.",
+      "category": "Gag Gift",
+      "steal_count": 0,
+      "currently_owned_by": null,
+      "is_dead": false
+    },
+    {
+      "name": "Mystery Candy Box",
+      "description": "Assorted candies with unexpected or unusual flavors.",
+      "category": "Food",
+      "steal_count": 0,
+      "currently_owned_by": null,
+      "is_dead": false
+    },
+    {
+      "name": "Funny Desk Calendar",
+      "description": "A daily calendar with jokes, memes, or bizarre facts.",
+      "category": "Office",
+      "steal_count": 0,
+      "currently_owned_by": null,
+      "is_dead": false
+    },
+    {
+      "name": "Reusable Grocery Bags with Weird Prints",
+      "description": "Eco-friendly bags covered in odd or humorous designs.",
+      "category": "Practical",
+      "steal_count": 0,
+      "currently_owned_by": null,
+      "is_dead": false
+    },
+    {
+      "name": "Scented Candle (Odd Scent)",
+      "description": "A candle scented like something unexpected but amusing.",
+      "category": "Home",
+      "steal_count": 0,
+      "currently_owned_by": null,
+      "is_dead": false
+    },
+    {
+      "name": "Portable Phone Stand",
+      "description": "A foldable stand for watching videos or video calls.",
+      "category": "Gadgets",
+      "steal_count": 0,
+      "currently_owned_by": null,
+      "is_dead": false
+    },
+    {
+      "name": "Scratch-Off World Map",
+      "description": "A map where countries can be scratched off as you visit them.",
+      "category": "Travel",
+      "steal_count": 0,
+      "currently_owned_by": null,
+      "is_dead": false
+    },
+    {
+      "name": "Mini Waffle Maker",
+      "description": "A small appliance for making single waffles.",
+      "category": "Kitchen",
+      "steal_count": 0,
+      "currently_owned_by": null,
+      "is_dead": false
+    },
+    {
+      "name": "Fake Plant That Looks Almost Real",
+      "description": "A low-maintenance plant for desks or shelves.",
+      "category": "Home",
+      "steal_count": 0,
+      "currently_owned_by": null,
+      "is_dead": false
+    },
+    {
+      "name": "Pun-Based T-Shirt",
+      "description": "A shirt featuring a clever or groan-worthy pun.",
+      "category": "Apparel",
+      "steal_count": 0,
+      "currently_owned_by": null,
+      "is_dead": false
+    },
+    {
+      "name": "Magnetic Poetry Kit",
+      "description": "Word magnets for creating poems or nonsense phrases.",
+      "category": "Creative",
+      "steal_count": 0,
+      "currently_owned_by": null,
+      "is_dead": false
+    },
+    {
+      "name": "Novelty Ice Cube Tray",
+      "description": "An ice tray that makes cubes in funny or unusual shapes.",
+      "category": "Kitchen",
+      "steal_count": 0,
+      "currently_owned_by": null,
+      "is_dead": false
+    },
+    {
+      "name": "Emergency Snack Stash",
+      "description": "A bundle of popular snacks packed together.",
+      "category": "Food",
+      "steal_count": 0,
+      "currently_owned_by": null,
+      "is_dead": false
+    },
+    {
+      "name": "Silicone Microwave Popcorn Popper",
+      "description": "A collapsible bowl for making popcorn quickly.",
+      "category": "Kitchen",
+      "steal_count": 0,
+      "currently_owned_by": null,
+      "is_dead": false
+    },
+    {
+      "name": "Stress Ball (Weird Shape)",
+      "description": "A squishy stress toy shaped like something unexpected.",
+      "category": "Desk Toy",
+      "steal_count": 0,
+      "currently_owned_by": null,
+      "is_dead": false
+    },
+    {
+      "name": "Random Trivia Card Game",
+      "description": "A fast-paced trivia game with strange and fun questions.",
+      "category": "Games",
+      "steal_count": 0,
+      "currently_owned_by": null,
+      "is_dead": false
+    }
+  ]
